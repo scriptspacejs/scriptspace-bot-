@@ -1,0 +1,79 @@
+{
+  "scriptspace": {
+    "title": "scriptspace",
+    "text": "𖹭 ˊˎ- This is an private server , be genuine here , made with love by <@1327564898460242015> ✮⋆˙\n\n⋆˚✿˖° Enjoy your wonderful day  ᡣ𐭩.ᐟ",
+    "author": "scriptspace",
+    "imageUrl": "https://cdn.discordapp.com/ephemeral-attachments/1396558074222870558/1397963919930163353/a964ff33-1eaf-49ed-b487-331b3ffe3ebd.gif?ex=6883a2db&is=6882515b&hm=cfd50bb80f5506d6f9e97a3d334947f4f4bab706927aff123e0bf7b214cfca47&",
+    "thumbnailUrl": "https://cdn.discordapp.com/attachments/1378464794499092581/1397953099074633790/f5d6d7b8003f8126.jpg?ex=688398c7&is=68824747&hm=6d8805dc924198e96fd24a4fec860675325d6a3292cdb46867636e356e63ec3a&",
+    "color": "FFFFFF",
+    "persistent": true,
+    "guildId": "1377670752832192582",
+    "deployedChannels": [],
+    "createdAt": 1753370972588
+  },
+  "scriptspace offcl": {
+    "title": "scriptspace offcl",
+    "text": "𖹭 ˊˎ- This is an private server , be genuine here , made with love by <@1327564898460242015>   ✮⋆˙\n\n⋆˚✿˖° Enjoy your wonderful day  ᡣ𐭩.ᐟ",
+    "author": "scriptspace",
+    "imageUrl": null,
+    "thumbnailUrl": "https://cdn.discordapp.com/attachments/1377709565130444921/1398718763813306480/-removebg-preview-removebg-preview.png?ex=688661dc&is=6885105c&hm=50f5748a313c7109cb8f71daae45d80a26fd21a867a6195b3476b1d2c6249f41&",
+    "color": "FFFFFF",
+    "persistent": true,
+    "guildId": "1377670752832192582",
+    "deployedChannels": [
+      {
+        "id": "1377708552159756390",
+        "name": "𑁤゛𝖱ᴇᴘᴏꜱɪᴛᴏʀʏ゛𔓘"
+      },
+      {
+        "id": "1392552177024897134",
+        "name": "゛𝖣ᴄ-ꜱᴛᴜꜰꜰꜱ゛ᯓ𖹭"
+      },
+      {
+        "id": "1377706025628467260",
+        "name": "༉‧₊゛𝖦ɪᴛ-ʜᴜʙ-ꜱʀᴄ゛꒱"
+      },
+      {
+        "id": "1377708474343096320",
+        "name": "𑁤゛𝖳ᴏᴏʟꜱ゛𔓘"
+      },
+      {
+        "id": "1393175826404474900",
+        "name": "゛𝖳ᴀɢꜱ゛ᯓ𖹭"
+      },
+      {
+        "id": "1377708693382238318",
+        "name": "𑁤゛𝖳ᴇꜱᴛɪɴɢ゛𔓘"
+      },
+      {
+        "id": "1392444454459408449",
+        "name": "゛𝖦ʀᴇᴇᴛꜱ゛ᯓ𖹭"
+      },
+      {
+        "id": "1378464691839303740",
+        "name": "ɞ゛ᵕ̈𝖲ᴄʀɪᴘᴛ-ᴅᴜᴍᴘꜱ"
+      },
+      {
+        "id": "1392534754913423581",
+        "name": "゛𝖭ꜱꜰᴡ゛ᯓ𖹭"
+      },
+      {
+        "id": "1392626151477743636",
+        "name": "゛𝖯ʀᴏᴍꜱ゛ᯓ𖹭"
+      }
+    ],
+    "createdAt": 1753551392407
+  },
+  "scriptspace test": {
+    "title": "scriptspace test",
+    "text": "𖹭 ˊˎ- This is an private server , be genuine here , made with love by <@1327564898460242015> ✮⋆˙",
+    "author": "scriptspace",
+    "imageUrl": null,
+    "thumbnailUrl": "https://cdn.discordapp.com/attachments/1377709565130444921/1398718763813306480/-removebg-preview-removebg-preview.png?ex=688661dc&is=6885105c&hm=50f5748a313c7109cb8f71daae45d80a26fd21a867a6195b3476b1d2c6249f41&",
+    "color": "FFFFFF",
+    "persistent": true,
+    "guildId": "1377670752832192582",
+    "deployedChannels": [],
+    "createdAt": 1753551591894
+  }
+}
